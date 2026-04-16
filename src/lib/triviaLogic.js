@@ -3,7 +3,7 @@ import { select, input } from '@inquirer/prompts';
 import { questions } from './questions.js';
 import { scoreManager } from './scoreManager.js';
 
-// Function 1: Ask  single question with timer
+//  Ask  single question with timer
 async function askQuestion(question, timeLimit = 10) {
   console.log(chalk.cyan(`\n ${question.text}`));
   console.log(chalk.yellow(`⏱  You have ${timeLimit} seconds to answer!\n`));
@@ -32,7 +32,7 @@ async function askQuestion(question, timeLimit = 10) {
   }
 }
 
-// Function 2: Check answer give feedback
+//  Check answer give feedback
 function checkAnswer(userAnswer, question) {
   if (userAnswer === null) {
     console.log(
@@ -52,7 +52,7 @@ function checkAnswer(userAnswer, question) {
   } else {
     console.log(
       chalk.red(
-        ` Fahhhh! The correct answer was: ${question.options[question.correct]}`,
+        `Fahhhh! The correct answer was: ${question.options[question.correct]}`,
       ),
     );
   }
@@ -60,7 +60,7 @@ function checkAnswer(userAnswer, question) {
   return isCorrect;
 }
 
-// Function 3: Run the quiz
+//  Run the quiz
 export async function startQuiz() {
   console.log(
     chalk.bold.blue('\n (❁´◡`❁) WELCOME TO THE TRIVIA CHALLENGE! \n'),
